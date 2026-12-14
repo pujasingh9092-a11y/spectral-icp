@@ -310,9 +310,9 @@ function rowName(s, o, k){ return s.id==='roles' ? 'role_'+slug(o[0]) : s.id+'_'
 
 f.innerHTML = STEPS.map((s,i) => {
   let h = '<section class="step" data-i="'+i+'">';
-  if (s.type==='intro') h += '<div class="hero"><div class="eye">Ideal customer profile</div>' +
-    '<h1>We did the research.<br><em>You confirm it.</em></h1>' +
-    '<p>We\'ve studied Spectral, your market and your competitors, and turned it into a short set of options. Tick what\'s right, reject what isn\'t, and add anything we missed.</p>' +
+  if (s.type==='intro') h += '<div class="hero"><div class="eye">GO MO × Spectral</div>' +
+    '<h1>Confirm your <em>ideal customer profile.</em></h1>' +
+    '<p>We\'ve researched your business and your competitors. Please go through this short questionnaire to confirm our findings about your ideal customer profile, and add anything we missed.</p>' +
     '<ul class="how"><li><span class="ic">'+I.check+'</span><div><b>Confirm or reject</b><span>Tick the options that fit Spectral.</span></div></li><li><span class="ic">'+I.plus+'</span><div><b>Add your own</b><span>Fill in anything we missed.</span></div></li><li><span class="ic">'+I.chat+'</span><div><b>Not sure?</b><span>Flag it and we\'ll talk it through on a call.</span></div></li></ul>' +
     '<div class="meta"><span>6 questions</span><span>About 5 minutes</span><span>Progress is saved on this device</span></div></div>';
   else if (s.type==='email') h += head(s,i) + '<div class="field"><label for="email">Work email</label><div class="inwrap">'+I.mail+'<input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="name@repiper.com" required></div><div class="err" id="emailErr"></div></div>';
